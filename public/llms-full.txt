@@ -1,0 +1,70 @@
+# Yellllcode — Complete Reference
+
+> Yellllcode connects websites, WhatsApp and workflow automation, AI systems, and API dashboards into one practical business system—delivered on fixed scope and price with 100% client ownership.
+
+## Overview
+
+Yellllcode is a technology partner focused on eliminating disconnected digital tools. Instead of building standalone websites or isolated scripts, Yellllcode connects front-end customer capture, automated messaging and qualification, AI document/assistant workflows, and internal operations dashboards so enquiries are captured, work is streamlined, and teams spend time on what matters.
+
+- **Canonical URL**: https://yellllcode-official.onrender.com/
+- **Direct Email**: yellllcode@gmail.com
+- **Availability**: Open for new projects
+
+## Operating Principles
+
+1. **Reply within 24 hours**: A real person replies to every enquiry—never an auto-reply.
+2. **Fixed scope, price, and timeline**: Provided in writing after a short discovery call, with no surprise invoices. Any scope changes are agreed in writing first.
+3. **You own everything**: Source code, domains, hosting, and automations live directly inside the client's own accounts with readable documentation and zero lock-in.
+4. **We stay after launch**: Ongoing fixes, monitoring, tweaks, and improvements after launch, with optional monthly support plans.
+
+## Services
+
+### 1. Websites
+Custom websites and web apps engineered for speed, search visibility, and lead conversion. Typical delivery timeline: two to four weeks from kickoff.
+
+### 2. Automation
+WhatsApp and workflow automation that replies in seconds, qualifies leads, routes enquiries, and books calls, visits, or tables automatically.
+
+### 3. AI systems
+Custom AI assistants, document parsing and Q&A workflows, and internal AI tools built around real business paperwork and operations.
+
+### 4. Systems (APIs & Dashboards)
+Custom APIs, operations dashboards, and third-party integrations that unify lead data, bookings, and results in one place, maintained and monitored after launch.
+
+## Delivery Process (Four Chapters)
+
+1. **Discover**: Understand the business, current bottlenecks, goals, and opportunities.
+2. **Design**: Shape the customer experience and the technical system behind it.
+3. **Build**: Develop, connect, and test every component together.
+4. **Support**: Ongoing maintenance, monitoring, and new features after launch.
+
+## Illustrative Concept Demos
+
+Note: The examples showcased on the site are illustrative system concepts and scripted simulations demonstrating Yellllcode's approach—they are explicitly labeled as illustrations rather than delivered client case studies:
+
+- **Restaurant desk**: Table booking, menu delivery, and order alerts on WhatsApp.
+- **Property enquiries**: Listing enquiries qualified, scored, and routed to the right agent.
+- **Clinic booking**: Website integrated with WhatsApp appointment reminders and follow-ups.
+- **Shop orders**: WhatsApp catalogue, order confirmation, and delivery tracking updates.
+- **Trade quotes**: Quote requests routed into a streamlined operations dashboard.
+- **Document desk**: AI workflow that sorts and answers questions from business paperwork.
+
+## Frequently Asked Questions
+
+### What services does Yellllcode offer?
+Yellllcode designs and builds custom websites, WhatsApp and workflow automations, AI assistants, document processing tools, and operations dashboards with API integrations. Instead of disconnected tools, we connect lead capture, automated qualification, booking, and internal reporting into one reliable system tailored to your business.
+
+### How long does a project take?
+Most custom websites ship in two to four weeks from kickoff. WhatsApp automation, AI assistants, and custom dashboard builds typically take two to six weeks depending on integration complexity. After our discovery call, you receive a fixed, written delivery timeline before any work or billing starts.
+
+### How do you price a project?
+Yellllcode works on fixed-scope, fixed-price project quotes rather than open-ended hourly billing. Following a short discovery call, we send a written proposal covering deliverables, timeline, and total price. You never face surprise invoices, and any scope changes are reviewed and approved by you in writing first.
+
+### Who owns the code and accounts?
+You own 100% of everything we build. All source code, domains, hosting, WhatsApp Business API setups, and automation workflows live directly inside your own company accounts—with zero vendor lock-in or hostage files—alongside clear documentation your team can read and maintain.
+
+### What happens after launch?
+We stay on after launch to keep your systems reliable. If anything breaks, we fix it, and we monitor integrations and workflows as your business grows. You can request ad-hoc updates anytime or choose a straightforward monthly support plan for ongoing maintenance and new features.
+
+### How quickly does Yellllcode reply to new enquiries?
+A real person replies to every enquiry within 24 hours—never an automated bot. You can reach us through the contact form on https://yellllcode-official.onrender.com/#contact or email yellllcode@gmail.com directly, and you will always know who you are speaking with from the first message.

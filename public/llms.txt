@@ -1,0 +1,34 @@
+# Yellllcode
+
+> Yellllcode is a technology partner and web studio that builds custom websites, WhatsApp and workflow automation, AI assistants, and operations dashboards connected into one working business system.
+
+## Core Facts
+
+- **Website**: https://yellllcode-official.onrender.com/
+- **Contact email**: yellllcode@gmail.com
+- **Response time**: Real human reply within 24 hours (no auto-replies)
+- **Pricing model**: Fixed scope, fixed price, and written timeline agreed upfront after a short discovery call
+- **Ownership**: 100% client ownership of all code, domains, hosting, and automation accounts with no vendor lock-in
+- **Post-launch**: Ongoing bug fixes, monitoring, maintenance, and optional support plans
+
+## Services
+
+- **Websites**: Custom websites and web apps engineered for speed, search visibility, and lead conversion.
+- **Automation**: WhatsApp and workflow automation that replies in seconds, qualifies leads, and books calls.
+- **AI systems**: Custom AI assistants, document parsing workflows, and internal tools tailored to business operations.
+- **Systems**: APIs, operations dashboards, and third-party integrations, maintained and monitored after launch.
+
+## Key Pages & Sections
+
+- [Home](https://yellllcode-official.onrender.com/): Studio overview, interactive system builder, scripted WhatsApp automation simulation, process, FAQs, and project enquiry form.
+- [Services](https://yellllcode-official.onrender.com/#services): Websites, Automation, AI systems, and Systems (APIs & dashboards).
+- [Interactive System Builder](https://yellllcode-official.onrender.com/#builder): Interactive diagram connecting Website, WhatsApp, AI assistant, and Dashboard nodes.
+- [WhatsApp Automation Demo](https://yellllcode-official.onrender.com/#demo): Illustrative scripted WhatsApp qualification and booking flows (Restaurant, Real estate, Clinic, Small business).
+- [Concept Work](https://yellllcode-official.onrender.com/#work): Illustrative system concepts (not delivered client case studies).
+- [Process](https://yellllcode-official.onrender.com/#process): Four chapters — Discover, Design, Build, Support.
+- [FAQ](https://yellllcode-official.onrender.com/#faq): Straight answers on project services, timelines, fixed pricing, ownership, post-launch support, and response times.
+- [Contact](https://yellllcode-official.onrender.com/#contact): Project enquiry form and direct email (`yellllcode@gmail.com`).
+
+## Extended Reference
+
+- [Full documentation (llms-full.txt)](https://yellllcode-official.onrender.com/llms-full.txt): Complete services, workflow concepts, process details, and full FAQ answers.
